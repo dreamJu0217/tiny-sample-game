@@ -1,0 +1,14 @@
+package dream.julian.game.modding.luaAPI.scheduler;
+
+import dream.julian.game.modding.luaAPI.SchedulerAPI;
+import org.luaj.vm2.LuaValue;
+import org.luaj.vm2.lib.OneArgFunction;
+
+public class StopSchedulerFunction extends OneArgFunction {
+    @Override
+    public LuaValue call(LuaValue luaValue) {
+        SchedulerAPI.stopScheduler(luaValue.checkjstring());
+
+        return null;
+    }
+}

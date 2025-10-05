@@ -1,0 +1,53 @@
+# JulianCraft-Java TODO list
+
+## TODO list for 1.0(can be edited)
+- [ ] Add modding
+    - [x] basic mod structure
+    - [x] adding blocks using modding
+    - [x] scheduler
+      - [x] Run scheduler
+      - [x] Stop scheduler
+      - [x] Resume scheduler
+      - [x] Pause scheduler
+      - [x] Restart scheduler
+    - [x] event API
+      - [x] Mouse events
+      - [x] Keyboard events
+      - [x] Player events
+      - [x] EventBus
+      - [x] InGame events
+    - [x] Player API
+      - [x] player.moved()
+      - [x] player.getCords()
+      - [x] player.setCords()
+      - [x] player.moveToLevel()
+      - [x] player.getLevel()
+    - [x] world
+      - [x] world.saveCurrentLevel()
+      - [x] world.setBlockAt()
+      - [x] world.getBlockAt()
+    - [ ] worldGen
+      - [ ] biomes generation
+      - [ ] ores generation
+      - [ ] structures generation
+    - [ ] Documentation
+    - [x] Inventory API
+- [x] Basic structures
+    - [x] Change block structure for "modding"
+    - [x] Change world data save format to more optimized format
+- [ ] Core
+    - [x] Add blocks break/set using mouse(left and right button)
+    - [x] Add inventory
+    - [x] On load new level player spawns on ground(not on air)
+    - [ ] Add ESCAPE menu in game
+    - [ ] Transfer to RayLib
+    - [ ] Multiscreen game
+- [ ] World
+    - [x] Player in world signature(player.json)
+    - [x] Structure generation
+    - [x] Multi Level worlds
+- [ ] Languages
+    - [ ] Add support for French, Spanish, Dutch
+- [ ] Menus
+    - [x] Add background to every menu
+    - [ ] Add about menu
